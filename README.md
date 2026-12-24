@@ -2,7 +2,6 @@
 
 ### Wallets
 
-Format:
 ```
     {
       "name": "ABC123 Wallet",
