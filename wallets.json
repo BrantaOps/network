@@ -1,5 +1,4 @@
 {
-  "wallets": [
     {
       "name": "Zap Cooking",
       "logo": "https://zap.cooking/zap_cooking_logo_white.svg",
@@ -106,22 +105,4 @@
       "website_url": "https://altradits.com/yebente",
       "coming_soon": true
     }
-  ],
-  "btcpay": [
-    {
-      "name": "Voltage",
-      "logo": "https://www.voltage.cloud/voltage-logo-white.svg",
-      "website_url": "https://voltage.cloud"
-    },
-    {
-      "name": "Aruba",
-      "logo": "https://branta.pro/assets/btcpay-logo.svg",
-      "website_url": "https://btc.aw"
-    },
-    {
-      "name": "Italy",
-      "logo": "https://branta.pro/assets/btcpay-logo.svg",
-      "website_url": "https://www.btcpayserver.it"
-    }
-  ]
 }
