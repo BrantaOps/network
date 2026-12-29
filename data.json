@@ -105,6 +105,16 @@
       "name": "Yebente",
       "website_url": "https://altradits.com/yebente",
       "coming_soon": true
+    },
+    {
+      "name": "LayerZ",
+      "website_url": "https://layerzwallet.com/",
+      "coming_soon": true
+    },
+    {
+      "name": "Cake",
+      "website_url": "https://cakewallet.com/",
+      "coming_soon": true
     }
   ],
   "btcpay": [
